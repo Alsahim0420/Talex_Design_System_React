@@ -1,0 +1,10 @@
+:root {
+  --talex-color-primary: #1e293b;
+  --talex-color-secondary: #6366f1;
+  --talex-color-tertiary: #35260c;
+  --talex-color-neutral: #787778;
+  --talex-color-background: #f8f7f8;
+  --talex-color-text: #16161a;
+  --talex-radius-md: 0.5rem;
+  --talex-font-sans: Inter, ui-sans-serif, system-ui, sans-serif;
+}

@@ -1,0 +1,10 @@
+.talex-button {
+  border: 1px solid transparent; border-radius: var(--talex-radius-md); cursor: pointer;
+  font: 600 0.875rem/1 var(--talex-font-sans); min-height: 2.5rem; padding: 0.75rem 1rem;
+}
+.talex-button--primary { background: var(--talex-color-primary); color: white; }
+.talex-button--secondary { background: var(--talex-color-secondary); color: white; }
+.talex-button--outlined { background: transparent; border-color: var(--talex-color-primary); color: var(--talex-color-primary); }
+.talex-button--inverted { background: white; color: var(--talex-color-primary); }
+.talex-button:focus-visible, .talex-input:focus-visible { outline: 2px solid var(--talex-color-secondary); outline-offset: 2px; }
+.talex-input { background: white; border: 1px solid #d1d5db; border-radius: var(--talex-radius-md); color: var(--talex-color-text); font: 400 1rem/1.5 var(--talex-font-sans); min-height: 2.5rem; padding: 0.5rem 0.75rem; }

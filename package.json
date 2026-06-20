@@ -1,7 +1,28 @@
 {
   "name": "talex-design-system",
   "private": true,
-  "version": "0.0.0",
+  "version": "0.1.0",
+  "description": "Componentes y tokens React del sistema de diseño TaleX.",
+  "files": [
+    "react-web/dist"
+  ],
+  "main": "./react-web/dist/index.js",
+  "module": "./react-web/dist/index.js",
+  "types": "./react-web/dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./react-web/dist/index.d.ts",
+      "import": "./react-web/dist/index.js"
+    },
+    "./styles.css": "./react-web/dist/style.css"
+  },
+  "sideEffects": [
+    "**/*.css"
+  ],
+  "peerDependencies": {
+    "react": "^18.0.0 || ^19.0.0",
+    "react-dom": "^18.0.0 || ^19.0.0"
+  },
   "workspaces": [
     "react-web"
   ],
@@ -9,6 +30,8 @@
     "dev:web": "npm run dev -w react-web",
     "build:web": "npm run build -w react-web",
     "lint:web": "npm run lint -w react-web",
+    "pack:web": "npm pack -w react-web",
+    "prepare": "npm run build:web",
     "test:flutter": "cd flutter-mobile && flutter test",
     "analyze:flutter": "cd flutter-mobile && flutter analyze"
   }
